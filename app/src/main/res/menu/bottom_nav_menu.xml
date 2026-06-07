@@ -1,0 +1,23 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_search_engine"
+        android:icon="@drawable/baseline_shopping_cart_24"
+        android:title="Search Engine" />
+
+    <item
+        android:id="@+id/navigation_favorites"
+        android:icon="@drawable/baseline_favorite_border_24"
+        android:title="Favorites" />
+
+    <item
+        android:id="@+id/navigation_converter"
+        android:icon="@drawable/baseline_calculate_24"
+        android:title="Converter" />
+
+    <item
+        android:id="@+id/navigation_exit"
+        android:icon="@drawable/account"
+        android:title="Log out"
+        />
+</menu>

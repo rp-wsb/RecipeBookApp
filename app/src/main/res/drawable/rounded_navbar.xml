@@ -1,0 +1,10 @@
+<!-- res/drawable/rounded_navbar.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/darkBlue"/> <!-- Kolor tła paska nawigacji -->
+    <corners android:radius="35dp" /> <!-- Zaokrąglenie -->
+    <padding
+        android:bottom="0dp"
+        android:left="0dp"
+        android:right="0dp"
+        android:top="0dp" />
+</shape>

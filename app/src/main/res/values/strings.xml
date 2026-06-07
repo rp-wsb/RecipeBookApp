@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">RecipeBookApp</string>
+    <string name="dish_name">Dish Name</string>
+    <string-array name="product_array">
+        <item>Wheat flour</item>
+        <item>Potato flour</item>
+        <item>Rye flour</item>
+        <item>Sugar</item>
+        <item>Powdered sugar</item>
+        <item>Honey</item>
+    </string-array>
+
+    <string-array name="unit_array">
+        <item>cup</item>
+        <item>tablespoon</item>
+        <item>teaspoon</item>
+    </string-array>
+
+    <string-array name="result_unit_array">
+        <item>g</item>
+        <item>kg</item>
+        <item>oz</item>
+    </string-array>
+
+    <string name="conversion_not_available">Conversion not available.</string>
+    <string name="product_not_supported">Product not supported.</string>
+</resources>
